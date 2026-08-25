@@ -1,0 +1,15 @@
+name: enterprise_retail_pos_inventory_suite_flutter_retail_pos_v2026_b62
+description: Enterprise Field Retail POS & Multi-Store Inventory Suite powered by Flutter 3.22 / Dart 3.4 Multi-Branch Retail POS & Inventory Suite
+version: 1.0.0+1
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.2.0
+  provider: ^6.1.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
